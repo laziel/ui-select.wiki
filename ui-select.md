@@ -22,6 +22,7 @@ The `ui-select` directive is the main directive of the module.
 |---|---|---|
 | `on-remove` | Occurs when an item was removed | `on-remove="someFunction($item, $model)"` |
 | `on-select` | Occurs when an item was selected | `on-select="someFunction($item, $model)"` |
+| `on-select` | Occurs when an select has closed | `on-close="someFunction()"` |
 
 ### Global Config Options
 
